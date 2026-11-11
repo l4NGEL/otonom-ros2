@@ -1,0 +1,10 @@
+geometry_msgs/Point hedef
+float32 tolerans      # m
+float32 azami_hiz     # m/s; 0 ise dugum parametresi kullanilir
+---
+bool ulasti
+float32 kalan_mesafe
+float32 gecen_sure
+---
+float32 kalan_mesafe
+geometry_msgs/Point konum

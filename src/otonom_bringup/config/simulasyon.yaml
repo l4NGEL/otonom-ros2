@@ -1,0 +1,61 @@
+arac_sim:
+  ros__parameters:
+    hz: 50.0
+    zaman_sabiti: 0.3
+    azami_ivme: 5.0
+    komut_zaman_asimi: 0.5
+    baslangic: [0.0, 0.0, 0.0]
+
+hedef_sim:
+  ros__parameters:
+    merkez: [30.0, 25.0]
+    yaricap: 10.0
+    acisal_hiz: 0.25          # rad/s -> cevrede 2.5 m/s
+    tespit_hz: 10.0
+    gurultu: 0.5              # m
+    kacirma_olasiligi: 0.15
+    aykiri_olasiligi: 0.03
+    gorus_menzili: 25.0       # egik mesafe, m
+    tohum: 42
+
+takip:
+  ros__parameters:
+    hz: 20.0
+    surec_gurultusu: 2.0
+    olcum_gurultusu: 0.5
+    kapi_esigi: 9.21
+    onay_sayisi: 3
+    aday_zaman_asimi: 0.6
+    ongoru_esigi: 0.35
+    azami_ongoru: 2.0
+
+navigasyon:
+  ros__parameters:
+    hz: 20.0
+    azami_hiz: 8.0
+    kazanc: 1.2
+    odom_zaman_asimi: 0.5
+
+gorev_yonetici:
+  ros__parameters:
+    # Alan taramasi; ilk cizgi (y=25) hedefin dolastigi bolgenin ortasindan
+    # gecer. Arac bu cizgide x=0..50'yi tararken hedefin x'ini mutlaka gecer;
+    # o anda yatay uzaklik en cok 10 m, egik mesafe en cok ~18 m (menzil 25).
+    # Yalniz cevreyi dolasan bir devriye ise hedefle ayni yonde, benzer acisal
+    # hizla donup hedefi hep karsi taraftan kacirabiliyor.
+    devriye_noktalari: [0.0, 25.0, 50.0, 25.0, 50.0, 45.0, 0.0, 45.0, 0.0, 5.0, 50.0, 5.0]
+    devriye_irtifasi: 15.0
+    kalkis_irtifasi: 10.0
+    ev: [0.0, 0.0]
+    takip_mesafesi: 8.0
+    takip_irtifasi: 12.0
+    takip_guncelleme_hz: 4.0
+    ongoru_suresi: 1.0
+    hedef_kayip_suresi: 3.0
+    odom_zaman_asimi: 0.5
+    dongu_hz: 10.0
+
+hedef_kopru:
+  ros__parameters:
+    port: 5700
+    cerceve: kamera

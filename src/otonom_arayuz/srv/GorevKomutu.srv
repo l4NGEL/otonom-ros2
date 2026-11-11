@@ -1,0 +1,8 @@
+uint8 BASLAT=1
+uint8 IPTAL=2      # bulundugu yere in
+uint8 EVE_DON=3    # eve don ve in
+uint8 komut
+---
+bool kabul
+string mesaj
+uint8 durum        # komuttan sonraki gorev durumu (GorevDurumu sabitleri)

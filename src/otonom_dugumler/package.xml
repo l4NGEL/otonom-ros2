@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>otonom_dugumler</name>
+  <version>0.1.0</version>
+  <description>Arac ve hedef simulasyonu, iz takipcisi, navigasyon eylem sunucusu, lifecycle gorev yoneticisi ve iha-takip UDP koprusu.</description>
+  <maintainer email="91789133+l4NGEL@users.noreply.github.com">Beyza Nur Kilic</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+  <depend>rclcpp_components</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>lifecycle_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>otonom_arayuz</depend>
+  <depend>otonom_cekirdek</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

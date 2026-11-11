@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>otonom_cekirdek</name>
+  <version>0.1.0</version>
+  <description>ROS'tan bagimsiz cekirdek: Kalman iz takipcisi, gorev durum makinesi, gudum, iha-takip UDP mesaji.</description>
+  <maintainer email="91789133+l4NGEL@users.noreply.github.com">Beyza Nur Kilic</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
