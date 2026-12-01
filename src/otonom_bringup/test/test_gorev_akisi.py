@@ -129,6 +129,10 @@ class TestGorevAkisi(unittest.TestCase):
     def test_tam_gorev(self):
         self._bekle(lambda: self._durumda(GorevDurumu.BEKLE), 30.0, 'gorev yoneticisi aktif')
         self._bekle(lambda: self.odom is not None, 10.0, 'odometri')
+        # Testin odometriyi görmesi yetmez: görev yöneticisi de görmüş olmalı,
+        # yoksa yavaş makinede BASLAT "odometri yok" diye reddedilir.
+        self._bekle(lambda: self.durum.odometri_saglikli, 10.0,
+                    'gorev yoneticisinde odometri saglikli')
 
         yanit = self._komut(GorevKomutu.Request.BASLAT)
         self.assertTrue(yanit.kabul, yanit.mesaj)
